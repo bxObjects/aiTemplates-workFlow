@@ -75,6 +75,11 @@ user releases it with =pypiProc.sh=), and other follow-ups (=assemblyUpdate=, an
 =bx-newResume-confirm= reads those lines and checks each upgrade with =pip show=. No file added or
 renamed: no =assemblyUpdate= needed.
 
+2026-12-19 (from a bisos-pip/b session, /bx-skills-improve): =bx-git-pull-list-add= step 3 writes a
+=git clone <remote> /bisos/git/bxRepos/<path>= line, listed first and left out of the pull-all loop, for
+a repo other hosts do not have yet (found with =bisos-web/revealAudioSpanSlides=, new that session, which
+=revealJs-sbom.pcs= links into =node_modules=). No file added or renamed: no =assemblyUpdate= needed.
+
 * Architecture
 
 - =mother/= --- the baseline installed into every project: =CLAUDE.md=, =AI-WORKFLOW.org=,

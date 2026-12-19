@@ -35,6 +35,10 @@ list instead of this session's repos.
      link a rebuilt host does not have), not the host's real path. The repo that holds
      =AI-Outputs.org= is listed too: the entry is committed and pushed with it, so link it last
      and say that;
+   - a repo that other hosts do not have yet (created, or first cloned, this session): a clone line
+     in place of its pull line, =[[bashRun:git clone <remote> /bisos/git/bxRepos/<path>]] --- <short
+     hash>=, listed first and left out of the pull-all loop; say what depends on it (a link, an
+     sbom), and put the step that uses it under "After the pull:";
    - a last line that pulls them all:
      =[[bashRun:cd /bisos/git/bxRepos && for d in <rel1> <rel2> ...; do git -C $d pull; done]]=;
    - a public repo committed but not pushed, not committed, or not under =/bisos/git/bxRepos=: a

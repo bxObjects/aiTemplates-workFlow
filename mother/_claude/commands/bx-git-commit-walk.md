@@ -39,7 +39,7 @@ Invoking this command is the user's agreement to that opening, in that editor, a
    =.claude/commands/bx-git-commit-msg.md= for it: 69/90, why first, the trailers), from that
    repo's diff against HEAD for the planned files (=git diff HEAD -- <files>=, and the content of
    untracked ones), and its AI-WorkPlan.org TODOs. =Requires:= names a repo of this walk and, when
-   it has landed already, its hash. Check every subject (69) and body line (90) mechanically before
+   it has landed already, its hash. Check every subject (69), that line 2 is blank, and every body line (90) mechanically before
    showing anything. Then show one table: #, repo, what to stage, push or hold, the subject. Keep
    the planned subjects (the table, or a file in the scratchpad): after a commit the repo's
    =.git/CLAUDE_COMMIT_MSG= may be gone, so step 5 cannot read them back from there.

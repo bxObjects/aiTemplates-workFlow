@@ -4,15 +4,15 @@
 #+OPTIONS: toc:4
 #+TAGS: me ai aiAndMe
 
-####+BEGIN: b:ai:workflow/driver
-####+END:
-
 ####+BEGIN: b:ai:file/particulars
 * AI Working Context
   Working Directory: /bisos/apps/defaults/ai-templates/bystar
   File: /bisos/git/auth/bxRepos/bisos/defaults/ai-templates/bystar/AI-WorkPlan.org
   Companion Docs: AI-DevStatus.org
 
+####+END:
+
+####+BEGIN: b:ai:workflow/driver
 ####+END:
 
 This Work Plan file drives the AI collaborative development.
